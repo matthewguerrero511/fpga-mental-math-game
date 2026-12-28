@@ -1,0 +1,40 @@
+# Quartus Prime build output
+db/
+incremental_db/
+output_files/
+qdb/
+dni/
+tmp-clearbox/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sld
+*.qarlog
+*.qar
+# Keep the .sof out of git; attach it to a GitHub Release instead
+*.sof
+*.pof
+
+# ModelSim / Questa
+work/
+simulation/
+transcript
+*.wlf
+*.vstf
+modelsim.ini
+wlf*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# ROM file copied into sim/ by run_tb.do
+sim/*.hex
